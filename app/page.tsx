@@ -25,6 +25,10 @@ export default function Home() {
       </header>
 
       <section className="hero" id="top">
+        <video className="hero-video" autoPlay muted loop playsInline preload="metadata" aria-label="Painter applying a fresh coat of paint to an interior wall">
+          <source src="/hero-painting.mp4" type="video/mp4" />
+        </video>
+        <div className="video-shade" aria-hidden="true" />
         <div className="hero-copy">
           <p className="eyebrow">San Juan Capistrano’s trusted painting team</p>
           <h1>Color applied<br />with <span>integrity.</span></h1>
@@ -38,10 +42,6 @@ export default function Home() {
           </div>
         </div>
         <div className="hero-visual">
-          <video className="hero-video" autoPlay muted loop playsInline preload="metadata" aria-label="Painter applying a fresh coat of paint to an interior wall">
-            <source src="/hero-painting.mp4" type="video/mp4" />
-          </video>
-          <div className="video-shade" aria-hidden="true" />
           <div className="logo-card"><img src="/mars-pro-painting-logo.png" alt="Mars Pro Painting — Your Vision. Our Integrity. Every Brush Stroke Counts." /></div>
           <p className="video-credit">Painting footage: Mixkit</p>
           <div className="project-note"><span>Serving</span><strong>South Orange County</strong></div>
