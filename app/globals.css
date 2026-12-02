@@ -114,3 +114,11 @@ footer p:last-child { text-align:right; }
 .hero-visual{display:none}
 @media(max-width:900px){.hero,.hero-copy{min-height:100svh}.hero-copy{width:100%;padding-top:150px;padding-bottom:65px}.hero h1{font-size:clamp(62px,9vw,90px)}}
 @media(max-width:560px){.hero-copy{padding:140px 22px 60px}.hero h1{font-size:62px}.hero-intro{font-size:17px}.hero-actions{gap:22px}.trust-row{margin-top:32px;font-size:11px}.hero-video{object-position:60% center}}
+
+/* Larger original header logo */
+.site-header .brand img{width:100px;height:78px;object-fit:contain}
+.site-header .brand{gap:14px}
+.site-header .brand span{font-size:22px}
+.site-header .brand em{font-size:16px}
+@media(max-width:900px){.site-header .brand img{width:84px;height:66px}.site-header{padding-top:10px;padding-bottom:10px}}
+@media(max-width:560px){.site-header .brand img{width:88px;height:68px}}
