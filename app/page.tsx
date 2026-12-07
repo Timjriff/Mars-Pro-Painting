@@ -1,6 +1,5 @@
-const phoneDisplay = '(949) 993-5300';
-const phoneHref = 'tel:+19499935300';
-const email = 'MARSProPaint@marspropainting.com';
+const phoneDisplay = '(949) 220-3176';
+const phoneHref = 'tel:+19492203176';
 
 const services = [
   { number: '01', title: 'Interior Painting', copy: 'Careful prep, crisp lines, and a smooth finish that makes every room feel renewed.' },
@@ -12,9 +11,8 @@ export default function Home() {
   return (
     <main>
       <header className="site-header">
-        <a className="brand" href="#top" aria-label="Mars Pro Painting home">
-          <img src="/mars-pro-painting-logo.png" alt="Mars Pro Painting" />
-          <span>MARS <em>Pro Painting</em></span>
+        <a className="brand" href="#top" aria-label="Manuel Painting home">
+          <span className="manuel-wordmark">MANUEL <em>PAINTING</em></span>
         </a>
         <nav aria-label="Main navigation">
           <a href="#services">Services</a>
@@ -30,19 +28,19 @@ export default function Home() {
         </video>
         <div className="video-shade" aria-hidden="true" />
         <div className="hero-copy">
-          <p className="eyebrow">San Juan Capistrano’s trusted painting team</p>
+          <p className="eyebrow">Manuel Painting · South Orange County</p>
           <h1>Color applied<br />with <span>integrity.</span></h1>
           <p className="hero-intro">Meticulous preparation. Clean, confident finishes. A painting experience built around your home and your peace of mind.</p>
           <div className="hero-actions">
             <a className="button" href={phoneHref}>Get a free estimate <span aria-hidden="true">↗</span></a>
-            <a className="text-link" href="#services">Explore our work <span aria-hidden="true">↓</span></a>
+            <a className="text-link" href="#services">Explore our services <span aria-hidden="true">↓</span></a>
           </div>
           <div className="trust-row" aria-label="Service highlights">
             <span>Residential painting</span><span>Detail-first preparation</span><span>Local & responsive</span>
           </div>
         </div>
         <div className="hero-visual">
-          <div className="logo-card"><img src="/mars-pro-painting-logo.png" alt="Mars Pro Painting — Your Vision. Our Integrity. Every Brush Stroke Counts." /></div>
+          <div className="logo-card"><strong>Manuel Painting</strong></div>
           <p className="video-credit">Painting footage: Mixkit</p>
           <div className="project-note"><span>Serving</span><strong>South Orange County</strong></div>
         </div>
@@ -50,7 +48,7 @@ export default function Home() {
 
       <section className="statement" id="approach">
         <p className="eyebrow">What sets us apart</p>
-        <blockquote>“Every brush stroke counts” isn’t just our motto—it’s how we approach every wall, cabinet, and detail.</blockquote>
+        <blockquote>A fresh finish starts with careful preparation—and a painter who cares about the details.</blockquote>
       </section>
 
       <section className="services" id="services">
@@ -88,15 +86,15 @@ export default function Home() {
         <div><p className="eyebrow">Ready when you are</p><h2>Let’s put a fresh coat on your vision.</h2></div>
         <div className="contact-actions">
           <a className="contact-phone" href={phoneHref}>{phoneDisplay} <span aria-hidden="true">↗</span></a>
-          <a href={`mailto:${email}`}>{email}</a>
-          <address>31878 Del Obispo St. #118-117<br />San Juan Capistrano, CA 92675</address>
+          <a href="sms:+19492203176">Text us about your project</a>
+          <p>Serving South Orange County</p>
         </div>
       </section>
 
       <footer>
-        <a className="footer-brand" href="#top">MARS <span>Pro Painting</span></a>
-        <p>Your Vision. Our Integrity. Every Brush Stroke Counts.</p>
-        <p>© {new Date().getFullYear()} Mars Pro Painting</p>
+        <a className="footer-brand" href="#top">MANUEL <span>Painting</span></a>
+        <p>Careful preparation. Beautiful results.</p>
+        <p>© {new Date().getFullYear()} Manuel Painting</p>
       </footer>
     </main>
   );

@@ -122,3 +122,9 @@ footer p:last-child { text-align:right; }
 .site-header .brand em{font-size:16px}
 @media(max-width:900px){.site-header .brand img{width:84px;height:66px}.site-header{padding-top:10px;padding-bottom:10px}}
 @media(max-width:560px){.site-header .brand img{width:88px;height:68px}}
+
+/* Manuel Painting wordmark */
+.site-header .brand .manuel-wordmark{display:block;font-size:30px;line-height:1;letter-spacing:.07em;font-weight:800}
+.site-header .brand .manuel-wordmark em{font-family:var(--font-sans),Arial,sans-serif;font-size:14px;letter-spacing:.35em;font-style:normal;margin-top:8px}
+a:focus-visible{outline:3px solid #fbb48f;outline-offset:6px}
+@media(max-width:560px){.site-header .brand .manuel-wordmark{display:block;font-size:24px}.site-header .brand .manuel-wordmark em{font-size:11px}.site-header{gap:15px}}
