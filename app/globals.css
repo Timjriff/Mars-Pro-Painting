@@ -1,5 +1,5 @@
 @import 'tailwindcss';
-:root { --ink:#161716; --orange:#f24f1d; --cream:#f3ede2; --paper:#fbfaf7; --sage:#c9d1c5; --muted:#66675f; }
+:root { --ink:#161716; --orange:#b88b35; --cream:#f4f4f2; --paper:#ffffff; --sage:#d2d2ce; --muted:#66675f; }
 * { box-sizing:border-box; }
 html { scroll-behavior:smooth; }
 body { margin:0; background:var(--paper); color:var(--ink); font-family:var(--font-sans),Arial,sans-serif; }
@@ -51,21 +51,21 @@ h2 { margin:0; font-size:clamp(45px,5.8vw,82px); font-weight:450; letter-spacing
 .service-card:last-child { border-right:0; }
 .service-number { font-size:12px; font-weight:800; letter-spacing:.1em; }
 .color-chip { width:88px; height:88px; margin:55px 0 38px; border-radius:50%; background:var(--orange); box-shadow:inset 12px -10px 0 rgba(0,0,0,.08); }
-.service-card:nth-child(2) .color-chip { background:#b6c1b1; }
-.service-card:nth-child(3) .color-chip { background:#d2a27c; }
+.service-card:nth-child(2) .color-chip { background:#333333; }
+.service-card:nth-child(3) .color-chip { background:#d3b77e; }
 .service-card h3 { margin:0; font-family:var(--font-serif); font-size:30px; font-weight:520; }
 .service-card p { max-width:330px; min-height:82px; color:var(--muted); line-height:1.6; }
 .service-card a { display:inline-flex; gap:25px; margin-top:18px; font-size:13px; font-weight:800; border-bottom:1px solid; padding-bottom:4px; }
 .service-card a span { color:var(--orange); }
 .process { display:grid; grid-template-columns:.9fr 1.1fr; background:var(--ink); color:white; }
 .process-copy { padding:120px clamp(24px,7vw,110px); border-right:1px solid #3e3f3c; }
-.eyebrow.light { color:#ff754c; }
+.eyebrow.light { color:#dbb767; }
 .process-copy h2 { font-size:clamp(45px,5vw,72px); }
 .process-copy>p:not(.eyebrow) { max-width:570px; margin:32px 0 42px; color:#b9bab4; font-size:17px; line-height:1.7; }
 .button-light { background:white; border-color:white; color:var(--ink); }
 .steps { margin:0; padding:80px clamp(24px,7vw,110px); list-style:none; }
 .steps li { display:grid; grid-template-columns:50px 1fr; gap:22px; padding:30px 0; border-bottom:1px solid #3e3f3c; }
-.steps li>span { color:#ff754c; font-size:12px; font-weight:800; }
+.steps li>span { color:#dbb767; font-size:12px; font-weight:800; }
 .steps strong { font-family:var(--font-serif); font-size:27px; font-weight:450; }
 .steps p { margin:8px 0 0; color:#a9aaa5; line-height:1.55; }
 .contact { display:grid; grid-template-columns:1fr .7fr; gap:80px; align-items:end; padding:130px clamp(24px,7vw,110px); background:var(--orange); color:white; }
@@ -126,5 +126,13 @@ footer p:last-child { text-align:right; }
 /* Manuel Painting wordmark */
 .site-header .brand .manuel-wordmark{display:block;font-size:30px;line-height:1;letter-spacing:.07em;font-weight:800}
 .site-header .brand .manuel-wordmark em{font-family:var(--font-sans),Arial,sans-serif;font-size:14px;letter-spacing:.35em;font-style:normal;margin-top:8px}
-a:focus-visible{outline:3px solid #fbb48f;outline-offset:6px}
+a:focus-visible{outline:3px solid #dbb767;outline-offset:6px}
 @media(max-width:560px){.site-header .brand .manuel-wordmark{display:block;font-size:24px}.site-header .brand .manuel-wordmark em{font-size:11px}.site-header{gap:15px}}
+
+/* Black, white, and gold palette from the supplied Manuel's Paintings logo. */
+.hero .button,.project-note,.contact{color:#161716}
+.contact-phone{border-color:#161716}
+.contact-actions>a:not(.contact-phone){border-color:#16171680}
+.button:hover{color:#161716}
+.button-light:hover{color:#161716}
+@media(prefers-reduced-motion:reduce){.hero{background:linear-gradient(135deg,#242424,#51452a)}}
