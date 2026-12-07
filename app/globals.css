@@ -136,3 +136,10 @@ a:focus-visible{outline:3px solid #dbb767;outline-offset:6px}
 .button:hover{color:#161716}
 .button-light:hover{color:#161716}
 @media(prefers-reduced-motion:reduce){.hero{background:linear-gradient(135deg,#242424,#51452a)}}
+
+/* Original Manuel's Paintings logo in the top-left header. */
+.site-header .brand{justify-self:start;min-width:0}
+.site-header .brand .header-logo{display:block;width:220px;height:auto;aspect-ratio:1658 / 832;object-fit:contain;background:#fff}
+@media(max-width:900px){.site-header .brand .header-logo{width:190px}}
+@media(max-width:560px){.site-header .brand .header-logo{width:150px}.site-header{column-gap:12px}}
+@media(max-width:360px){.site-header .brand .header-logo{width:130px}.site-header .button-small{padding:0 10px;font-size:11px}}

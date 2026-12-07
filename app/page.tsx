@@ -12,7 +12,7 @@ export default function Home() {
     <main>
       <header className="site-header">
         <a className="brand" href="#top" aria-label="Manuel Painting home">
-          <span className="manuel-wordmark">MANUEL <em>PAINTING</em></span>
+          <img className="header-logo" src="/manuel-painting-logo.webp" alt="Manuel’s Paintings" width="1658" height="832" fetchPriority="high" />
         </a>
         <nav aria-label="Main navigation">
           <a href="#services">Services</a>
