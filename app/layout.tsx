@@ -8,10 +8,10 @@ const serif = Fraunces({ variable: '--font-serif', subsets: ['latin'] });
 export const metadata: Metadata = {
   metadataBase: new URL('https://mars-pro-painting.vercel.app'),
   title: 'Manuel Painting | San Juan Capistrano, CA',
-  description: 'Professional interior, exterior, and cabinet painting in San Juan Capistrano and South Orange County. Call Manuel Painting for a free estimate.',
+  description: 'Commercial painting, residential painting, and pressure washing in San Juan Capistrano and South Orange County. Call Manuel Painting for a free estimate.',
   openGraph: {
     title: 'Manuel Painting | Color applied with integrity.',
-    description: 'Professional interior, exterior, and cabinet painting in San Juan Capistrano and South Orange County.',
+    description: 'Commercial painting, residential painting, and pressure washing in San Juan Capistrano and South Orange County.',
     images: [{ url: '/manuel-painting-social.svg', width: 1200, height: 630, alt: 'Manuel Painting — Color applied with integrity.' }],
   },
   twitter: {

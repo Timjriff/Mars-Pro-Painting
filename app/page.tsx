@@ -1,12 +1,6 @@
 const phoneDisplay = '(949) 220-3176';
 const phoneHref = 'tel:+19492203176';
 
-const services = [
-  { number: '01', title: 'Interior Painting', copy: 'Careful prep, crisp lines, and a smooth finish that makes every room feel renewed.' },
-  { number: '02', title: 'Exterior Painting', copy: 'Durable, weather-ready finishes designed to protect and elevate your home’s curb appeal.' },
-  { number: '03', title: 'Cabinets & Details', copy: 'A refined refresh for cabinets, trim, doors, and the details that pull a space together.' },
-];
-
 export default function Home() {
   return (
     <main>
@@ -15,7 +9,7 @@ export default function Home() {
           <img className="header-logo" src="/manuel-painting-logo.webp" alt="Manuel’s Paintings" width="1658" height="832" fetchPriority="high" />
         </a>
         <nav aria-label="Main navigation">
-          <a href="#services">Services</a>
+          <a href="/services">Services</a>
           <a href="#approach">Our approach</a>
           <a href="#contact">Contact</a>
         </nav>
@@ -33,7 +27,7 @@ export default function Home() {
           <p className="hero-intro">Meticulous preparation. Clean, confident finishes. A painting experience built around your home and your peace of mind.</p>
           <div className="hero-actions">
             <a className="button" href={phoneHref}>Get a free estimate <span aria-hidden="true">↗</span></a>
-            <a className="text-link" href="#services">Explore our services <span aria-hidden="true">↓</span></a>
+            <a className="text-link" href="/services">Explore our services</a>
           </div>
           <div className="trust-row" aria-label="Service highlights">
             <span>Residential painting</span><span>Detail-first preparation</span><span>Local & responsive</span>
@@ -49,22 +43,6 @@ export default function Home() {
       <section className="statement" id="approach">
         <p className="eyebrow">What sets us apart</p>
         <blockquote>A fresh finish starts with careful preparation—and a painter who cares about the details.</blockquote>
-      </section>
-
-      <section className="services" id="services">
-        <div className="section-heading">
-          <div><p className="eyebrow">Our services</p><h2>Made to look right.<br />Built to last.</h2></div>
-          <p>From a single-room refresh to a complete exterior transformation, we bring disciplined preparation and a sharp eye to every project.</p>
-        </div>
-        <div className="service-grid">
-          {services.map((service) => (
-            <article className="service-card" key={service.number}>
-              <span className="service-number">{service.number}</span><div className="color-chip" aria-hidden="true" />
-              <h3>{service.title}</h3><p>{service.copy}</p>
-              <a href={phoneHref} aria-label={`Ask about ${service.title}`}>Ask about this service <span aria-hidden="true">→</span></a>
-            </article>
-          ))}
-        </div>
       </section>
 
       <section className="process">
