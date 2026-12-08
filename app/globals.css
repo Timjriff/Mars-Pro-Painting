@@ -145,14 +145,14 @@ a:focus-visible{outline:3px solid #dbb767;outline-offset:6px}
 @media(max-width:360px){.site-header .brand .header-logo{width:130px}.site-header .button-small{padding:0 10px;font-size:11px}}
 
 /* Seamless white header, coordinated with the original logo artwork. */
-.site-header{background:#fff;color:var(--ink);min-height:116px;padding:8px clamp(22px,5vw,76px);border-bottom:1px solid #b88b3538;box-shadow:0 4px 22px #0000000c;column-gap:28px}
+.site-header{background:#fff;color:var(--ink);min-height:80px;padding:4px clamp(22px,5vw,76px);border-bottom:1px solid #b88b3538;box-shadow:0 4px 22px #0000000c;column-gap:28px}
 .site-header .brand{line-height:0}
-.site-header .brand .header-logo{width:200px;height:auto;background:transparent;mix-blend-mode:multiply}
+.site-header .brand .header-logo{width:140px;height:auto;background:transparent;mix-blend-mode:multiply}
 .site-header nav{gap:30px}
 .site-header nav a{padding:10px 0;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
 .site-header nav a:hover{color:#916920;border-color:var(--orange)}
 .site-header .button-small{min-height:46px;padding:0 22px;background:var(--ink);color:#fff;border:1px solid var(--ink);border-radius:3px}
 .site-header .button-small:hover{background:var(--orange);border-color:var(--orange);color:var(--ink)}
-@media(max-width:900px){.site-header{min-height:100px;padding-top:6px;padding-bottom:6px}.site-header .brand .header-logo{width:176px}}
-@media(max-width:560px){.site-header{min-height:90px;padding:7px 18px;column-gap:14px}.site-header .brand .header-logo{width:150px}.site-header .button-small{padding:0 14px;min-height:42px;font-size:12px}}
-@media(max-width:360px){.site-header{padding-left:14px;padding-right:14px;column-gap:10px}.site-header .brand .header-logo{width:130px}.site-header .button-small{padding:0 10px;font-size:11px}}
+@media(max-width:900px){.site-header{min-height:76px;padding-top:4px;padding-bottom:4px}.site-header .brand .header-logo{width:132px}}
+@media(max-width:560px){.site-header{min-height:72px;padding:4px 18px;column-gap:14px}.site-header .brand .header-logo{width:124px}.site-header .button-small{padding:0 14px;min-height:42px;font-size:12px}}
+@media(max-width:360px){.site-header{padding-left:14px;padding-right:14px;column-gap:10px}.site-header .brand .header-logo{width:116px}.site-header .button-small{padding:0 10px;font-size:11px}}
