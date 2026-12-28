@@ -38,7 +38,8 @@ export default function ServicesPage() {
           <img className="header-logo" src="/manuel-painting-logo.webp" alt="Manuel’s Paintings" width="1658" height="832" fetchPriority="high" />
         </a>
         <nav aria-label="Main navigation">
-          <a href="/services" aria-current="page">Services</a>
+          <a href="/" aria-current="page">Home</a>
+          <a href="/services">Services</a>
           <a href="/#approach">Our approach</a>
           <a href="/#contact">Contact</a>
         </nav>
